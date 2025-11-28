@@ -1,0 +1,5 @@
+{
+  "name": "FinAA",
+  "description": "A comprehensive financial management assistant that tracks net worth, assets, and liabilities. Features mock Plaid integration for bank connections, manual transaction entry, and Gemini 3 Pro powered financial insights.",
+  "requestFramePermissions": []
+}
